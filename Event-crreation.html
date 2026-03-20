@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="side-bar">
+            <img src="Frame 501.png">
+            
+            <ul>
+                <li>
+                    <i class="fa-solid fa-house"></i>
+                    <a href="#">Dashboard</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-circle-plus"></i>
+                    <a href="#">Create Events</a>
+                </li>
+
+                <li>
+                    <i class="fa-regular fa-calendar"></i>
+                    <a href="#">Events</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-user-group"></i>
+                    <a href="#">Volunteers</a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-certificate"></i>
+                    <a href="#">Certificates</a>
+                </li>
+
+                <li>
+                    <i class="fa-regular fa-building"></i>
+                    <a href="#">Profile</a>
+                </li>
+
+                <li>    
+                    <i class="fa-solid fa-right-from-bracket"></i>
+                    <a href="#">Logout</a>
+                </li>
+             </ul>
+        </div>
+
+
+        <div class="main-container">
+            <div class="nav">
+                <h3 id="nav-h3">Create Event</h3> 
+                
+                <div class="nav2">
+                    <a href="#" class="create-btn">Create Event</a>
+                    <i class="fas fa-bell"></i>
+                    <i class="fas fa-user"></i>
+                </div>
+            </div>
+
+            <div class="container2">
+                <div class="upload-img">
+                    <i class="fa-solid fa-camera">
+                        <input type="file" class="file-input">
+                    </i>
+                    <h3>Upload Event Image</h3>
+                </div>
+
+                <div class="field 1">
+                    <label>Event Name</label>
+                    <input type="text">
+                </div>
+
+                <div class="field 2">
+                    <label>Category</label>
+                    <select>
+                        <option>Select your category</option>
+                        <option>Community ervice</option>
+                        <option>Environmental</option>
+                        <option>Health/Medical Support</option>
+                        <option>Education</option>
+                        <option value="">Event Support</option>
+                    </select>
+                </div>
+
+                <div class="field-3">
+                    <label>Volunteer role</label>
+                        <p class="roles-sub">Add one or more role</p>
+
+                        <div class="input-volunteer">
+                            <div class="input-box">
+                                <input type="text" placeholder="Enter your role... (e.g clean-up volunteer)" id="input-box">
+                                <span>
+                                    <button class="plus-icon">+</button>
+                                </span>
+                            </div>
+                        </div>
+                        
+                </div>
+
+                <div class="field 4">
+                    <label>Description</label>
+                    <textarea></textarea>
+                </div>
+
+                <div class="field 5">
+                    <label>Description</label>
+                    <textarea placeholder="Requirement 1; Requirement 2; Requirement 3"></textarea>
+                </div>
+            
+            <div class="field-6">
+
+                <div>
+                    <label>Start Date</label>
+                    <input type="date">
+                </div>
+                <div>
+                    <label>End Date</label>
+                    <input type="date">
+                </div>
+                <div>
+                     <label>Time</label>
+                     <input type="time" placeholder="Choose your time">
+                </div>
+            </div>
+
+            <div class="field 7">
+                <label for=""> Location</label>
+                <input type="text">
+            </div>
+
+            <div class="field-8">
+                <label for="">No of Volunteers</label>
+                <div class="no-of-volunteer">
+                        <span class="count">40</span>
+                       <span><a href="">+</a> </span>
+                        <span><a href="">-</a> </span>
+                    </span>
+                </div>
+                    </div>
+
+            <div class="field-9">
+                <label>Certificate</label>
+                <input type="checkbox">
+             </div>
+
+            <div class="field-10">
+                <a href="#" class="save">Save Draft</a>
+                <a href="#" id="publish">Publish Event</a>
+            </div>
+            
+        </div>
+    </div>
+
+    </div>
+    <script>
+        const input = document.querySelector(".input-box");
+        const button = document.querySelector(".plus-icon");
+        const list = document.getElementById("roleList");
+
+        button.addEventListener("click", () => {
+            if (input.value.trim() !== "") {
+                const li = document.createElement("li");
+                li.textContent = input.value;
+                list.appendChild(li);
+                input.value = "";
+            }
+});
+    </script>
+</body>
+</html>
